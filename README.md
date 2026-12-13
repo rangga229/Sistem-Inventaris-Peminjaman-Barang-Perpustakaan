@@ -8,7 +8,7 @@ bawaan `sqlite3` tanpa ORM.
 > Tema gelap modern, sidebar navigasi, tabel interaktif, modal form/konfirmasi,
 > toast notification, grafik batang Rich, maskot ASCII, dan dukungan mouse +
 > keyboard.
-
+-
 ---
 
 ## 1. Fitur Utama
